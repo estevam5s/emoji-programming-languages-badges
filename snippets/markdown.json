@@ -1,0 +1,1374 @@
+{
+  "Ableton": {
+    "prefix": "ableton",
+    "body": [
+      "[![Ableton](https://skillicons.dev/icons?i=ableton)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Ableton"
+  },
+  "ActivityPub": {
+    "prefix": "activitypub",
+    "body": [
+      "[![ActivityPub](https://skillicons.dev/icons?i=activitypub)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de ActivityPub"
+  },
+  "Actix": {
+    "prefix": "actix",
+    "body": [
+      "[![Actix](https://skillicons.dev/icons?i=actix)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Actix"
+  },
+  "Adonis": {
+    "prefix": "adonis",
+    "body": [
+      "[![Adonis](https://skillicons.dev/icons?i=adonis)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Adonis"
+  },
+  "AfterEffects": {
+    "prefix": "aftereffects",
+    "body": [
+      "[![AfterEffects](https://skillicons.dev/icons?i=aftereffects)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de AfterEffects"
+  },
+  "AiScript": {
+    "prefix": "aiscript",
+    "body": [
+      "[![AiScript](https://skillicons.dev/icons?i=aiscript)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de AiScript"
+  },
+  "AlpineJS": {
+    "prefix": "alpinejs",
+    "body": [
+      "[![AlpineJS](https://skillicons.dev/icons?i=alpinejs)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de AlpineJS"
+  },
+  "AndroidStudio": {
+    "prefix": "androidstudio",
+    "body": [
+      "[![AndroidStudio](https://skillicons.dev/icons?i=androidstudio)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de AndroidStudio"
+  },
+  "Angular": {
+    "prefix": "angular",
+    "body": [
+      "[![Angular](https://skillicons.dev/icons?i=angular)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Angular"
+  },
+  "Ansible": {
+    "prefix": "ansible",
+    "body": [
+      "[![Ansible](https://skillicons.dev/icons?i=ansible)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Ansible"
+  },
+  "Apollo": {
+    "prefix": "apollo",
+    "body": [
+      "[![Apollo](https://skillicons.dev/icons?i=apollo)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Apollo"
+  },
+  "Appwrite": {
+    "prefix": "appwrite",
+    "body": [
+      "[![Appwrite](https://skillicons.dev/icons?i=appwrite)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Appwrite"
+  },
+  "Arduino": {
+    "prefix": "arduino",
+    "body": [
+      "[![Arduino](https://skillicons.dev/icons?i=arduino)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Arduino"
+  },
+  "Astro": {
+    "prefix": "astro",
+    "body": [
+      "[![Astro](https://skillicons.dev/icons?i=astro)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Astro"
+  },
+  "Atom": {
+    "prefix": "atom",
+    "body": [
+      "[![Atom](https://skillicons.dev/icons?i=atom)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Atom"
+  },
+  "Audition": {
+    "prefix": "audition",
+    "body": [
+      "[![Audition](https://skillicons.dev/icons?i=audition)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Audition"
+  },
+  "AutoCAD": {
+    "prefix": "autocad",
+    "body": [
+      "[![AutoCAD](https://skillicons.dev/icons?i=autocad)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de AutoCAD"
+  },
+  "AWS": {
+    "prefix": "aws",
+    "body": [
+      "[![AWS](https://skillicons.dev/icons?i=aws)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de AWS"
+  },
+  "Azul": {
+    "prefix": "azul",
+    "body": [
+      "[![Azul](https://skillicons.dev/icons?i=azul)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Azul"
+  },
+  "Azure": {
+    "prefix": "azure",
+    "body": [
+      "[![Azure](https://skillicons.dev/icons?i=azure)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Azure"
+  },
+  "Babel": {
+    "prefix": "babel",
+    "body": [
+      "[![Babel](https://skillicons.dev/icons?i=babel)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Babel"
+  },
+  "Bash": {
+    "prefix": "bash",
+    "body": [
+      "[![Bash](https://skillicons.dev/icons?i=bash)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Bash"
+  },
+  "Bevy": {
+    "prefix": "bevy",
+    "body": [
+      "[![Bevy](https://skillicons.dev/icons?i=bevy)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Bevy"
+  },
+  "Blender": {
+    "prefix": "blender",
+    "body": [
+      "[![Blender](https://skillicons.dev/icons?i=blender)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Blender"
+  },
+  "Bootstrap": {
+    "prefix": "bootstrap",
+    "body": [
+      "[![Bootstrap](https://skillicons.dev/icons?i=bootstrap)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Bootstrap"
+  },
+  "BSD": {
+    "prefix": "bsd",
+    "body": [
+      "[![BSD](https://skillicons.dev/icons?i=bsd)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de BSD"
+  },
+  "C": {
+    "prefix": "c",
+    "body": [
+      "[![C](https://skillicons.dev/icons?i=c)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de C"
+  },
+  "Cassandra": {
+    "prefix": "cassandra",
+    "body": [
+      "[![Cassandra](https://skillicons.dev/icons?i=cassandra)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Cassandra"
+  },
+  "Clojure": {
+    "prefix": "clojure",
+    "body": [
+      "[![Clojure](https://skillicons.dev/icons?i=clojure)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Clojure"
+  },
+  "Cloudflare": {
+    "prefix": "cloudflare",
+    "body": [
+      "[![Cloudflare](https://skillicons.dev/icons?i=cloudflare)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Cloudflare"
+  },
+  "CMake": {
+    "prefix": "cmake",
+    "body": [
+      "[![CMake](https://skillicons.dev/icons?i=cmake)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de CMake"
+  },
+  "CodePen": {
+    "prefix": "codepen",
+    "body": [
+      "[![CodePen](https://skillicons.dev/icons?i=codepen)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de CodePen"
+  },
+  "CoffeeScript": {
+    "prefix": "coffeescript",
+    "body": [
+      "[![CoffeeScript](https://skillicons.dev/icons?i=coffeescript)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de CoffeeScript"
+  },
+  "CPP": {
+    "prefix": "cpp",
+    "body": [
+      "[![CPP](https://skillicons.dev/icons?i=cpp)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de CPP"
+  },
+  "Crystal": {
+    "prefix": "crystal",
+    "body": [
+      "[![Crystal](https://skillicons.dev/icons?i=crystal)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Crystal"
+  },
+  "CS": {
+    "prefix": "cs",
+    "body": [
+      "[![CS](https://skillicons.dev/icons?i=cs)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de CS"
+  },
+  "CSS": {
+    "prefix": "css",
+    "body": [
+      "[![CSS](https://skillicons.dev/icons?i=css)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de CSS"
+  },
+  "D3": {
+    "prefix": "d3",
+    "body": [
+      "[![D3](https://skillicons.dev/icons?i=d3)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de D3"
+  },
+  "Dart": {
+    "prefix": "dart",
+    "body": [
+      "[![Dart](https://skillicons.dev/icons?i=dart)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Dart"
+  },
+  "DENO": {
+    "prefix": "deno",
+    "body": [
+      "[![DENO](https://skillicons.dev/icons?i=deno)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de DENO"
+  },
+  "DevTo": {
+    "prefix": "devto",
+    "body": [
+      "[![DevTo](https://skillicons.dev/icons?i=devto)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de DevTo"
+  },
+  "Discord": {
+    "prefix": "discord",
+    "body": [
+      "[![Discord](https://skillicons.dev/icons?i=discord)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Discord"
+  },
+  "DiscordBots": {
+    "prefix": "discordbots",
+    "body": [
+      "[![DiscordBots](https://skillicons.dev/icons?i=discordbots)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de DiscordBots"
+  },
+  "Django": {
+    "prefix": "django",
+    "body": [
+      "[![Django](https://skillicons.dev/icons?i=django)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Django"
+  },
+  "Docker": {
+    "prefix": "docker",
+    "body": [
+      "[![Docker](https://skillicons.dev/icons?i=docker)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Docker"
+  },
+  "DotNet": {
+    "prefix": "dotnet",
+    "body": [
+      "[![DotNet](https://skillicons.dev/icons?i=dotnet)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de DotNet"
+  },
+  "DynamoDB": {
+    "prefix": "dynamodb",
+    "body": [
+      "[![DynamoDB](https://skillicons.dev/icons?i=dynamodb)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de DynamoDB"
+  },
+  "Eclipse": {
+    "prefix": "eclipse",
+    "body": [
+      "[![Eclipse](https://skillicons.dev/icons?i=eclipse)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Eclipse"
+  },
+  "Electron": {
+    "prefix": "electron",
+    "body": [
+      "[![Electron](https://skillicons.dev/icons?i=electron)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Electron"
+  },
+  "Elixir": {
+    "prefix": "elixir",
+    "body": [
+      "[![Elixir](https://skillicons.dev/icons?i=elixir)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Elixir"
+  },
+  "Emacs": {
+    "prefix": "emacs",
+    "body": [
+      "[![Emacs](https://skillicons.dev/icons?i=emacs)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Emacs"
+  },
+  "Ember": {
+    "prefix": "ember",
+    "body": [
+      "[![Ember](https://skillicons.dev/icons?i=ember)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Ember"
+  },
+  "Emotion": {
+    "prefix": "emotion",
+    "body": [
+      "[![Emotion](https://skillicons.dev/icons?i=emotion)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Emotion"
+  },
+  "ExpressJS": {
+    "prefix": "expressjs",
+    "body": [
+      "[![ExpressJS](https://skillicons.dev/icons?i=expressjs)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de ExpressJS"
+  },
+  "FastAPI": {
+    "prefix": "fastapi",
+    "body": [
+      "[![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de FastAPI"
+  },
+  "Fediverse": {
+    "prefix": "fediverse",
+    "body": [
+      "[![Fediverse](https://skillicons.dev/icons?i=fediverse)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Fediverse"
+  },
+  "Figma": {
+    "prefix": "figma",
+    "body": [
+      "[![Figma](https://skillicons.dev/icons?i=figma)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Figma"
+  },
+  "Firebase": {
+    "prefix": "firebase",
+    "body": [
+      "[![Firebase](https://skillicons.dev/icons?i=firebase)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Firebase"
+  },
+  "Flask": {
+    "prefix": "flask",
+    "body": [
+      "[![Flask](https://skillicons.dev/icons?i=flask)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Flask"
+  },
+  "Flutter": {
+    "prefix": "flutter",
+    "body": [
+      "[![Flutter](https://skillicons.dev/icons?i=flutter)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Flutter"
+  },
+  "Forth": {
+    "prefix": "forth",
+    "body": [
+      "[![Forth](https://skillicons.dev/icons?i=forth)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Forth"
+  },
+  "Fortran": {
+    "prefix": "fortran",
+    "body": [
+      "[![Fortran](https://skillicons.dev/icons?i=fortran)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Fortran"
+  },
+  "GameMakerStudio": {
+    "prefix": "gamemakerstudio",
+    "body": [
+      "[![GameMakerStudio](https://skillicons.dev/icons?i=gamemakerstudio)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de GameMakerStudio"
+  },
+  "Gatsby": {
+    "prefix": "gatsby",
+    "body": [
+      "[![Gatsby](https://skillicons.dev/icons?i=gatsby)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Gatsby"
+  },
+  "GCP": {
+    "prefix": "gcp",
+    "body": [
+      "[![GCP](https://skillicons.dev/icons?i=gcp)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de GCP"
+  },
+  "Gherkin": {
+    "prefix": "gherkin",
+    "body": [
+      "[![Gherkin](https://skillicons.dev/icons?i=gherkin)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Gherkin"
+  },
+  "Git": {
+    "prefix": "git",
+    "body": [
+      "[![Git](https://skillicons.dev/icons?i=git)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Git"
+  },
+  "Github": {
+    "prefix": "github",
+    "body": [
+      "[![Github](https://skillicons.dev/icons?i=github)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Github"
+  },
+  "GithubActions": {
+    "prefix": "githubactions",
+    "body": [
+      "[![GithubActions](https://skillicons.dev/icons?i=githubactions)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de GithubActions"
+  },
+  "GitLab": {
+    "prefix": "gitlab",
+    "body": [
+      "[![GitLab](https://skillicons.dev/icons?i=gitlab)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de GitLab"
+  },
+  "Godot": {
+    "prefix": "godot",
+    "body": [
+      "[![Godot](https://skillicons.dev/icons?i=godot)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Godot"
+  },
+  "GoLang": {
+    "prefix": "golang",
+    "body": [
+      "[![GoLang](https://skillicons.dev/icons?i=golang)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de GoLang"
+  },
+  "Gradle": {
+    "prefix": "gradle",
+    "body": [
+      "[![Gradle](https://skillicons.dev/icons?i=gradle)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Gradle"
+  },
+  "Grafana": {
+    "prefix": "grafana",
+    "body": [
+      "[![Grafana](https://skillicons.dev/icons?i=grafana)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Grafana"
+  },
+  "GraphQL": {
+    "prefix": "graphql",
+    "body": [
+      "[![GraphQL](https://skillicons.dev/icons?i=graphql)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de GraphQL"
+  },
+  "GTK": {
+    "prefix": "gtk",
+    "body": [
+      "[![GTK](https://skillicons.dev/icons?i=gtk)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de GTK"
+  },
+  "Gulp": {
+    "prefix": "gulp",
+    "body": [
+      "[![Gulp](https://skillicons.dev/icons?i=gulp)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Gulp"
+  },
+  "Haskell": {
+    "prefix": "haskell",
+    "body": [
+      "[![Haskell](https://skillicons.dev/icons?i=haskell)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Haskell"
+  },
+  "Haxe": {
+    "prefix": "haxe",
+    "body": [
+      "[![Haxe](https://skillicons.dev/icons?i=haxe)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Haxe"
+  },
+  "HaxeFlixel": {
+    "prefix": "haxeflixel",
+    "body": [
+      "[![HaxeFlixel](https://skillicons.dev/icons?i=haxeflixel)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de HaxeFlixel"
+  },
+  "Heroku": {
+    "prefix": "heroku",
+    "body": [
+      "[![Heroku](https://skillicons.dev/icons?i=heroku)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Heroku"
+  },
+  "Hibernate": {
+    "prefix": "hibernate",
+    "body": [
+      "[![Hibernate](https://skillicons.dev/icons?i=hibernate)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Hibernate"
+  },
+  "HTML": {
+    "prefix": "html",
+    "body": [
+      "[![HTML](https://skillicons.dev/icons?i=html)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de HTML"
+  },
+  "Idea": {
+    "prefix": "idea",
+    "body": [
+      "[![Idea](https://skillicons.dev/icons?i=idea)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Idea"
+  },
+  "Illustrator": {
+    "prefix": "illustrator",
+    "body": [
+      "[![Illustrator](https://skillicons.dev/icons?i=illustrator)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Illustrator"
+  },
+  "Instagram": {
+    "prefix": "instagram",
+    "body": [
+      "[![Instagram](https://skillicons.dev/icons?i=instagram)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Instagram"
+  },
+  "IPFS": {
+    "prefix": "ipfs",
+    "body": [
+      "[![IPFS](https://skillicons.dev/icons?i=ipfs)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de IPFS"
+  },
+  "Java": {
+    "prefix": "java",
+    "body": [
+      "[![Java](https://skillicons.dev/icons?i=java)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Java"
+  },
+  "JavaScript": {
+    "prefix": "javascript",
+    "body": [
+      "[![JavaScript](https://skillicons.dev/icons?i=javascript)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de JavaScript"
+  },
+  "Jenkins": {
+    "prefix": "jenkins",
+    "body": [
+      "[![Jenkins](https://skillicons.dev/icons?i=jenkins)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Jenkins"
+  },
+  "Jest": {
+    "prefix": "jest",
+    "body": [
+      "[![Jest](https://skillicons.dev/icons?i=jest)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Jest"
+  },
+  "JQuery": {
+    "prefix": "jquery",
+    "body": [
+      "[![JQuery](https://skillicons.dev/icons?i=jquery)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de JQuery"
+  },
+  "Julia": {
+    "prefix": "julia",
+    "body": [
+      "[![Julia](https://skillicons.dev/icons?i=julia)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Julia"
+  },
+  "Kafka": {
+    "prefix": "kafka",
+    "body": [
+      "[![Kafka](https://skillicons.dev/icons?i=kafka)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Kafka"
+  },
+  "Kotlin": {
+    "prefix": "kotlin",
+    "body": [
+      "[![Kotlin](https://skillicons.dev/icons?i=kotlin)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Kotlin"
+  },
+  "Ktor": {
+    "prefix": "ktor",
+    "body": [
+      "[![Ktor](https://skillicons.dev/icons?i=ktor)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Ktor"
+  },
+  "Kubernetes": {
+    "prefix": "kubernetes",
+    "body": [
+      "[![Kubernetes](https://skillicons.dev/icons?i=kubernetes)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Kubernetes"
+  },
+  "Laravel": {
+    "prefix": "laravel",
+    "body": [
+      "[![Laravel](https://skillicons.dev/icons?i=laravel)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Laravel"
+  },
+  "LaTeX": {
+    "prefix": "latex",
+    "body": [
+      "[![LaTeX](https://skillicons.dev/icons?i=latex)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de LaTeX"
+  },
+  "LinkedIn": {
+    "prefix": "linkedin",
+    "body": [
+      "[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de LinkedIn"
+  },
+  "Linux": {
+    "prefix": "linux",
+    "body": [
+      "[![Linux](https://skillicons.dev/icons?i=linux)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Linux"
+  },
+  "Lit": {
+    "prefix": "lit",
+    "body": [
+      "[![Lit](https://skillicons.dev/icons?i=lit)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Lit"
+  },
+  "Lua": {
+    "prefix": "lua",
+    "body": [
+      "[![Lua](https://skillicons.dev/icons?i=lua)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Lua"
+  },
+  "Markdown": {
+    "prefix": "markdown",
+    "body": [
+      "[![Markdown](https://skillicons.dev/icons?i=markdown)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Markdown"
+  },
+  "Mastodon": {
+    "prefix": "mastodon",
+    "body": [
+      "[![Mastodon](https://skillicons.dev/icons?i=mastodon)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Mastodon"
+  },
+  "MaterialUI": {
+    "prefix": "materialui",
+    "body": [
+      "[![MaterialUI](https://skillicons.dev/icons?i=materialui)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de MaterialUI"
+  },
+  "Matlab": {
+    "prefix": "matlab",
+    "body": [
+      "[![Matlab](https://skillicons.dev/icons?i=matlab)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Matlab"
+  },
+  "Maven": {
+    "prefix": "maven",
+    "body": [
+      "[![Maven](https://skillicons.dev/icons?i=maven)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Maven"
+  },
+  "Misskey": {
+    "prefix": "misskey",
+    "body": [
+      "[![Misskey](https://skillicons.dev/icons?i=misskey)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Misskey"
+  },
+  "MongoDB": {
+    "prefix": "mongodb",
+    "body": [
+      "[![MongoDB](https://skillicons.dev/icons?i=mongodb)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de MongoDB"
+  },
+  "MySQL": {
+    "prefix": "mysql",
+    "body": [
+      "[![MySQL](https://skillicons.dev/icons?i=mysql)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de MySQL"
+  },
+  "NeoVim": {
+    "prefix": "neovim",
+    "body": [
+      "[![NeoVim](https://skillicons.dev/icons?i=neovim)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de NeoVim"
+  },
+  "NestJS": {
+    "prefix": "nestjs",
+    "body": [
+      "[![NestJS](https://skillicons.dev/icons?i=nestjs)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de NestJS"
+  },
+  "Netlify": {
+    "prefix": "netlify",
+    "body": [
+      "[![Netlify](https://skillicons.dev/icons?i=netlify)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Netlify"
+  },
+  "NextJS": {
+    "prefix": "nextjs",
+    "body": [
+      "[![NextJS](https://skillicons.dev/icons?i=nextjs)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de NextJS"
+  },
+  "Nginx": {
+    "prefix": "nginx",
+    "body": [
+      "[![Nginx](https://skillicons.dev/icons?i=nginx)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Nginx"
+  },
+  "Nim": {
+    "prefix": "nim",
+    "body": [
+      "[![Nim](https://skillicons.dev/icons?i=nim)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Nim"
+  },
+  "NodeJS": {
+    "prefix": "nodejs",
+    "body": [
+      "[![NodeJS](https://skillicons.dev/icons?i=nodejs)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de NodeJS"
+  },
+  "NuxtJS": {
+    "prefix": "nuxtjs",
+    "body": [
+      "[![NuxtJS](https://skillicons.dev/icons?i=nuxtjs)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de NuxtJS"
+  },
+  "OCaml": {
+    "prefix": "ocaml",
+    "body": [
+      "[![OCaml](https://skillicons.dev/icons?i=ocaml)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de OCaml"
+  },
+  "Octave": {
+    "prefix": "octave",
+    "body": [
+      "[![Octave](https://skillicons.dev/icons?i=octave)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Octave"
+  },
+  "OpenShift": {
+    "prefix": "openshift",
+    "body": [
+      "[![OpenShift](https://skillicons.dev/icons?i=openshift)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de OpenShift"
+  },
+  "OpenStack": {
+    "prefix": "openstack",
+    "body": [
+      "[![OpenStack](https://skillicons.dev/icons?i=openstack)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de OpenStack"
+  },
+  "Perl": {
+    "prefix": "perl",
+    "body": [
+      "[![Perl](https://skillicons.dev/icons?i=perl)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Perl"
+  },
+  "Photoshop": {
+    "prefix": "photoshop",
+    "body": [
+      "[![Photoshop](https://skillicons.dev/icons?i=photoshop)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Photoshop"
+  },
+  "PHP": {
+    "prefix": "php",
+    "body": [
+      "[![PHP](https://skillicons.dev/icons?i=php)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de PHP"
+  },
+  "Plan9": {
+    "prefix": "plan9",
+    "body": [
+      "[![Plan9](https://skillicons.dev/icons?i=plan9)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Plan9"
+  },
+  "PlanetScale": {
+    "prefix": "planetscale",
+    "body": [
+      "[![PlanetScale](https://skillicons.dev/icons?i=planetscale)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de PlanetScale"
+  },
+  "PostgreSQL": {
+    "prefix": "postgresql",
+    "body": [
+      "[![PostgreSQL](https://skillicons.dev/icons?i=postgresql)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de PostgreSQL"
+  },
+  "Postman": {
+    "prefix": "postman",
+    "body": [
+      "[![Postman](https://skillicons.dev/icons?i=postman)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Postman"
+  },
+  "Powershell": {
+    "prefix": "powershell",
+    "body": [
+      "[![Powershell](https://skillicons.dev/icons?i=powershell)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Powershell"
+  },
+  "Premiere": {
+    "prefix": "premiere",
+    "body": [
+      "[![Premiere](https://skillicons.dev/icons?i=premiere)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Premiere"
+  },
+  "Prisma": {
+    "prefix": "prisma",
+    "body": [
+      "[![Prisma](https://skillicons.dev/icons?i=prisma)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Prisma"
+  },
+  "Processing": {
+    "prefix": "processing",
+    "body": [
+      "[![Processing](https://skillicons.dev/icons?i=processing)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Processing"
+  },
+  "Prometheus": {
+    "prefix": "prometheus",
+    "body": [
+      "[![Prometheus](https://skillicons.dev/icons?i=prometheus)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Prometheus"
+  },
+  "Pug": {
+    "prefix": "pug",
+    "body": [
+      "[![Pug](https://skillicons.dev/icons?i=pug)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Pug"
+  },
+  "Python": {
+    "prefix": "python",
+    "body": [
+      "[![Python](https://skillicons.dev/icons?i=python)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Python"
+  },
+  "PyTorch": {
+    "prefix": "pytorch",
+    "body": [
+      "[![PyTorch](https://skillicons.dev/icons?i=pytorch)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de PyTorch"
+  },
+  "QT": {
+    "prefix": "qt",
+    "body": [
+      "[![QT](https://skillicons.dev/icons?i=qt)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de QT"
+  },
+  "R": {
+    "prefix": "r",
+    "body": [
+      "[![R](https://skillicons.dev/icons?i=r)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de R"
+  },
+  "RabbitMQ": {
+    "prefix": "rabbitmq",
+    "body": [
+      "[![RabbitMQ](https://skillicons.dev/icons?i=rabbitmq)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de RabbitMQ"
+  },
+  "Rails": {
+    "prefix": "rails",
+    "body": [
+      "[![Rails](https://skillicons.dev/icons?i=rails)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Rails"
+  },
+  "RaspberryPi": {
+    "prefix": "raspberrypi",
+    "body": [
+      "[![RaspberryPi](https://skillicons.dev/icons?i=raspberrypi)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de RaspberryPi"
+  },
+  "React": {
+    "prefix": "react",
+    "body": [
+      "[![React](https://skillicons.dev/icons?i=react)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de React"
+  },
+  "ReactiveX": {
+    "prefix": "reactivex",
+    "body": [
+      "[![ReactiveX](https://skillicons.dev/icons?i=reactivex)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de ReactiveX"
+  },
+  "Redis": {
+    "prefix": "redis",
+    "body": [
+      "[![Redis](https://skillicons.dev/icons?i=redis)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Redis"
+  },
+  "Redux": {
+    "prefix": "redux",
+    "body": [
+      "[![Redux](https://skillicons.dev/icons?i=redux)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Redux"
+  },
+  "Regex": {
+    "prefix": "regex",
+    "body": [
+      "[![Regex](https://skillicons.dev/icons?i=regex)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Regex"
+  },
+  "Remix": {
+    "prefix": "remix",
+    "body": [
+      "[![Remix](https://skillicons.dev/icons?i=remix)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Remix"
+  },
+  "Replit": {
+    "prefix": "replit",
+    "body": [
+      "[![Replit](https://skillicons.dev/icons?i=replit)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Replit"
+  },
+  "Rocket": {
+    "prefix": "rocket",
+    "body": [
+      "[![Rocket](https://skillicons.dev/icons?i=rocket)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Rocket"
+  },
+  "RollupJS": {
+    "prefix": "rollupjs",
+    "body": [
+      "[![RollupJS](https://skillicons.dev/icons?i=rollupjs)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de RollupJS"
+  },
+  "ROS": {
+    "prefix": "ros",
+    "body": [
+      "[![ROS](https://skillicons.dev/icons?i=ros)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de ROS"
+  },
+  "Ruby": {
+    "prefix": "ruby",
+    "body": [
+      "[![Ruby](https://skillicons.dev/icons?i=ruby)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Ruby"
+  },
+  "Rust": {
+    "prefix": "rust",
+    "body": [
+      "[![Rust](https://skillicons.dev/icons?i=rust)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Rust"
+  },
+  "Sass": {
+    "prefix": "sass",
+    "body": [
+      "[![Sass](https://skillicons.dev/icons?i=sass)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Sass"
+  },
+  "Scala": {
+    "prefix": "scala",
+    "body": [
+      "[![Scala](https://skillicons.dev/icons?i=scala)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Scala"
+  },
+  "Selenium": {
+    "prefix": "selenium",
+    "body": [
+      "[![Selenium](https://skillicons.dev/icons?i=selenium)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Selenium"
+  },
+  "Sentry": {
+    "prefix": "sentry",
+    "body": [
+      "[![Sentry](https://skillicons.dev/icons?i=sentry)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Sentry"
+  },
+  "Sequelize": {
+    "prefix": "sequelize",
+    "body": [
+      "[![Sequelize](https://skillicons.dev/icons?i=sequelize)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Sequelize"
+  },
+  "Sketchup": {
+    "prefix": "sketchup",
+    "body": [
+      "[![Sketchup](https://skillicons.dev/icons?i=sketchup)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Sketchup"
+  },
+  "Solidity": {
+    "prefix": "solidity",
+    "body": [
+      "[![Solidity](https://skillicons.dev/icons?i=solidity)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Solidity"
+  },
+  "SolidJS": {
+    "prefix": "solidjs",
+    "body": [
+      "[![SolidJS](https://skillicons.dev/icons?i=solidjs)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de SolidJS"
+  },
+  "Spring": {
+    "prefix": "spring",
+    "body": [
+      "[![Spring](https://skillicons.dev/icons?i=spring)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Spring"
+  },
+  "SQLite": {
+    "prefix": "sqlite",
+    "body": [
+      "[![SQLite](https://skillicons.dev/icons?i=sqlite)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de SQLite"
+  },
+  "StackOverflow": {
+    "prefix": "stackoverflow",
+    "body": [
+      "[![StackOverflow](https://skillicons.dev/icons?i=stackoverflow)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de StackOverflow"
+  },
+  "StyledComponents": {
+    "prefix": "styledcomponents",
+    "body": [
+      "[![StyledComponents](https://skillicons.dev/icons?i=styledcomponents)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de StyledComponents"
+  },
+  "Supabase": {
+    "prefix": "supabase",
+    "body": [
+      "[![Supabase](https://skillicons.dev/icons?i=supabase)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Supabase"
+  },
+  "Svelte": {
+    "prefix": "svelte",
+    "body": [
+      "[![Svelte](https://skillicons.dev/icons?i=svelte)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Svelte"
+  },
+  "SVG": {
+    "prefix": "svg",
+    "body": [
+      "[![SVG](https://skillicons.dev/icons?i=svg)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de SVG"
+  },
+  "Swift": {
+    "prefix": "swift",
+    "body": [
+      "[![Swift](https://skillicons.dev/icons?i=swift)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Swift"
+  },
+  "Symfony": {
+    "prefix": "symfony",
+    "body": [
+      "[![Symfony](https://skillicons.dev/icons?i=symfony)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Symfony"
+  },
+  "TailwindCSS": {
+    "prefix": "tailwindcss",
+    "body": [
+      "[![TailwindCSS](https://skillicons.dev/icons?i=tailwindcss)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de TailwindCSS"
+  },
+  "Tauri": {
+    "prefix": "tauri",
+    "body": [
+      "[![Tauri](https://skillicons.dev/icons?i=tauri)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Tauri"
+  },
+  "TensorFlow": {
+    "prefix": "tensorflow",
+    "body": [
+      "[![TensorFlow](https://skillicons.dev/icons?i=tensorflow)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de TensorFlow"
+  },
+  "ThreeJS": {
+    "prefix": "threejs",
+    "body": [
+      "[![ThreeJS](https://skillicons.dev/icons?i=threejs)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de ThreeJS"
+  },
+  "Twitter": {
+    "prefix": "twitter",
+    "body": [
+      "[![Twitter](https://skillicons.dev/icons?i=twitter)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Twitter"
+  },
+  "TypeScript": {
+    "prefix": "typescript",
+    "body": [
+      "[![TypeScript](https://skillicons.dev/icons?i=typescript)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de TypeScript"
+  },
+  "Unity": {
+    "prefix": "unity",
+    "body": [
+      "[![Unity](https://skillicons.dev/icons?i=unity)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Unity"
+  },
+  "UnrealEngine": {
+    "prefix": "unrealengine",
+    "body": [
+      "[![UnrealEngine](https://skillicons.dev/icons?i=unrealengine)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de UnrealEngine"
+  },
+  "V": {
+    "prefix": "v",
+    "body": [
+      "[![V](https://skillicons.dev/icons?i=v)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de V"
+  },
+  "Vala": {
+    "prefix": "vala",
+    "body": [
+      "[![Vala](https://skillicons.dev/icons?i=vala)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Vala"
+  },
+  "Vercel": {
+    "prefix": "vercel",
+    "body": [
+      "[![Vercel](https://skillicons.dev/icons?i=vercel)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Vercel"
+  },
+  "VIM": {
+    "prefix": "vim",
+    "body": [
+      "[![VIM](https://skillicons.dev/icons?i=vim)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de VIM"
+  },
+  "VisualStudio": {
+    "prefix": "visualstudio",
+    "body": [
+      "[![VisualStudio](https://skillicons.dev/icons?i=visualstudio)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de VisualStudio"
+  },
+  "Vite": {
+    "prefix": "vite",
+    "body": [
+      "[![Vite](https://skillicons.dev/icons?i=vite)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Vite"
+  },
+  "VSCode": {
+    "prefix": "vscode",
+    "body": [
+      "[![VSCode](https://skillicons.dev/icons?i=vscode)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de VSCode"
+  },
+  "VueJS": {
+    "prefix": "vuejs",
+    "body": [
+      "[![VueJS](https://skillicons.dev/icons?i=vuejs)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de VueJS"
+  },
+  "WebAssembly": {
+    "prefix": "webassembly",
+    "body": [
+      "[![WebAssembly](https://skillicons.dev/icons?i=webassembly)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de WebAssembly"
+  },
+  "Webflow": {
+    "prefix": "webflow",
+    "body": [
+      "[![Webflow](https://skillicons.dev/icons?i=webflow)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Webflow"
+  },
+  "Webpack": {
+    "prefix": "webpack",
+    "body": [
+      "[![Webpack](https://skillicons.dev/icons?i=webpack)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Webpack"
+  },
+  "WindiCSS": {
+    "prefix": "windicss",
+    "body": [
+      "[![WindiCSS](https://skillicons.dev/icons?i=windicss)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de WindiCSS"
+  },
+  "Wordpress": {
+    "prefix": "wordpress",
+    "body": [
+      "[![Wordpress](https://skillicons.dev/icons?i=wordpress)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Wordpress"
+  },
+  "Workers": {
+    "prefix": "workers",
+    "body": [
+      "[![Workers](https://skillicons.dev/icons?i=workers)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Workers"
+  },
+  "XD": {
+    "prefix": "xd",
+    "body": [
+      "[![XD](https://skillicons.dev/icons?i=xd)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de XD"
+  },
+  "Zig": {
+    "prefix": "zig",
+    "body": [
+      "[![Zig](https://skillicons.dev/icons?i=zig)](https://skillicons.dev)"
+    ],
+    "description": "Ícone de Zig"
+  }
+}
