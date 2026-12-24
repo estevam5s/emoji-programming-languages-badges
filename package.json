@@ -1,0 +1,63 @@
+{
+  "name": "emoji-programming-languages-badges",
+  "displayName": "Emoji Programming Languages ​​Badges",
+  "description": "Snippets to insert emoji badges to your markdown file. These are shields.io badges boosted with emojis 😎",
+  "version": "0.0.3",
+  "publisher": "EstevamSouza",
+  "engines": {
+    "vscode": "^1.28.0"
+  },
+  "license": "MIT",
+  "preview": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/emoji-programming-languages-badges.git"
+  },
+  "author": {
+    "name": "Estevam Souza",
+    "email": "estevamsouzalaureth@gmail.com"
+  },
+  "icon": "icon.png",
+  "keywords": [
+    "Snippets",
+    "Badges",
+    "Emoji",
+    "Emoji Badges",
+    "Shields",
+    "shields.io",
+    "shieldsio",
+    "Markdown",
+    "md",
+    "emojipedia.org",
+    "emojipedia",
+    "Emoji on badges",
+    "Badges for VS Code",
+    "VS Code",
+    "VSCode",
+    "Labels"
+  ],
+  "categories": [
+    "Snippets",
+    "Themes"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "markdown",
+        "path": "./snippets/markdown.json"
+      },
+      {
+        "language": "markdown",
+        "path": "./snippets/selos.json"
+      }
+    ]
+  },
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "empacotar": "npx --yes @vscode/vsce@3 package"
+  },
+  "bugs": {
+    "url": "https://github.com/estevam5s/emoji-programming-languages-badges/issues"
+  },
+  "homepage": "https://github.com/estevam5s/emoji-programming-languages-badges#readme"
+}
